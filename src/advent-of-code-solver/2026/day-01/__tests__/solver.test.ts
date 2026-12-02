@@ -34,17 +34,17 @@ describe('day 1', () => {
     });
   });
   describe('part one', () => {
-    it(`should equal to 43`, () => {
+    it(`should equal to 186276`, () => {
       solver = new DustyShedSolver(input);
       const result = solver.solvePartOne();
       expect(result).toEqual(186276);
     });
   });
   describe('part two', () => {
-    it(`should equal to 4711`, () => {
+    it(`should equal to 193050`, () => {
       solver = new DustyShedSolver(input);
       const result = solver.solvePartTwo();
-      expect(result).toEqual(4711);
+      expect(result).toEqual(193050);
     });
   });
 });
