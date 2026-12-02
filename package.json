@@ -27,7 +27,7 @@
   "devDependencies": {
     "@biomejs/biome": "^2.3.6",
     "@springworks/biome-config": "^3005.464.1",
-    "@types/node": "^24.10.2",
+    "@types/node": "^26.6.11",
     "esmock": "^2.6.9",
     "expect": "^29.7.0",
     "filenamify-url": "^4.0.0",
