@@ -17,7 +17,8 @@ Every problem has example data, but the problem should be solved with a personal
 | [2022](https://github.com/kotlinski/advent-of-code/tree/main/src/advent-of-code-solver/2022) | 16  |
 | [2023](https://github.com/kotlinski/advent-of-code/tree/main/src/advent-of-code-solver/2023) | 36  |
 | [2024](https://github.com/kotlinski/advent-of-code/tree/main/src/advent-of-code-solver/2024) | 32  |
-| [2025](https://github.com/kotlinski/advent-of-code/tree/main/src/advent-of-code-solver/2025) | 16  |
+| [2025](https://github.com/kotlinski/advent-of-code/tree/main/src/advent-of-code-solver/2025) | 17  |
+| [2026](https://github.com/kotlinski/advent-of-code/tree/main/src/advent-of-code-solver/2025) |  2  |
 
 ## Prerequisite
 
