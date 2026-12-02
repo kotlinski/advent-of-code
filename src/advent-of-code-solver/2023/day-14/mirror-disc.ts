@@ -24,7 +24,7 @@ export class MirrorDisc {
   }
 
   public countLoad(): number {
-    return this.disc.traverseRows((sum, row, index, values) => {
+    return this.disc.traverseRows((sum, _row, index, values) => {
       const count = values.filter((value) => value === 'O').length;
       sum += count * (this.disc.height - index);
       return sum;
@@ -45,7 +45,7 @@ export class MirrorDisc {
    * Will tilt to the given direction
    */
   private getRockRollerCallback(direction: Direction) {
-    return (_prev: Tile<RockType>, tiles: Tile<RockType>[], index: number, values: RockType[]) => {
+    return (_prev: Tile<RockType>, tiles: Tile<RockType>[], _index: number, values: RockType[]) => {
       // tilt values in row/column depending direction
       const sorted_values = this.memo_sort(direction, values);
 

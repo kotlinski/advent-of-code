@@ -83,7 +83,7 @@ export default class RestroomRedoubtSolver extends Solver<Robot[]> {
    * .*.........
    * *..........
    */
-  private hasXmasTreeTop(positions: Coordinate[], i: number, width: number, height: number) {
+  private hasXmasTreeTop(positions: Coordinate[], _i: number, _width: number, _height: number) {
     const robots = new Set<string>(positions.map((pos) => coordinateToString(pos)));
     for (const pos of positions) {
       if (

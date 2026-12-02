@@ -16,7 +16,7 @@ export default class TrashCompactorSolver extends Solver<ParsedType> {
       .map((line) => line.split(''));
     const operators = lines.at(-1)!;
 
-    const frame_indexes: number[] = operators.reduce((indexes: number[], char: string, index: number) => {
+    const frame_indexes: number[] = operators.reduce((indexes: number[], _char: string, index: number) => {
       if (operators[index] !== ' ') {
         indexes.push(index);
       }

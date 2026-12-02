@@ -18,9 +18,5 @@
     "inlineSources": true,
     "inlineSourceMap": true
   },
-  "ts-node": {
-    "files": true,
-    "transpileOnly": true
-  },
   "exclude": ["node_modules", "coverage"]
 }
