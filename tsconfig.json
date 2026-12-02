@@ -3,7 +3,7 @@
     "target": "es2023",
     "moduleResolution": "NodeNext",
     "module": "NodeNext",
-    "outDir": "build",
+    "types": ["node"],
     "allowJs": false,
     "resolveJsonModule": true,
     "esModuleInterop": true,
@@ -17,10 +17,6 @@
     "skipLibCheck": true,
     "inlineSources": true,
     "inlineSourceMap": true
-  },
-  "ts-node": {
-    "files": true,
-    "transpileOnly": true
   },
   "exclude": ["node_modules", "coverage"]
 }

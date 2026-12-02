@@ -1,5 +1,4 @@
 import Solver from '../../../advent-of-code-solver/solver.js';
-import { removeEmptyLinesPredicate } from '../../common/array-operations/filter.js';
 import { summarize } from '../../common/array-operations/reduce.js';
 
 export interface PageOrderingUpdateRules {

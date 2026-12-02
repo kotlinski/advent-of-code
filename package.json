@@ -7,14 +7,14 @@
   "author": "Simon Kotlinski",
   "license": "MIT",
   "scripts": {
-    "esm": "node --no-warnings --loader=ts-node/esm",
+    "esm": "node --no-warnings --import tsx",
     "check": "tsc --noEmit",
-    "test": "node --no-warnings --loader=ts-node/esm --test 'src/**/*test.ts'",
+    "test": "node --no-warnings --import tsx --test 'src/**/*test.ts'",
     "lint": "biome lint --diagnostic-level=error",
     "lint-fix": "biome lint --diagnostic-level=error --write",
     "format": "biome format --diagnostic-level=error --write",
     "init-solver": "yarn esm src/scripts/initiate-new-solver/index.ts",
-    "solve": "node --no-warnings --loader=ts-node/esm src/scripts/run-solver/index.ts"
+    "solve": "node --no-warnings --import tsx src/scripts/run-solver/index.ts"
   },
   "repository": {
     "type": "git",
@@ -25,15 +25,14 @@
   },
   "homepage": "https://github.com/kotlinski/advent-of-code#readme",
   "devDependencies": {
-    "@biomejs/biome": "^2.3.6",
-    "@springworks/biome-config": "^3005.464.1",
-    "@types/node": "^24.10.2",
-    "esmock": "^2.6.9",
-    "expect": "^29.7.0",
+    "@biomejs/biome": "^2.6.9",
+    "@springworks/biome-config": "^3005.534.3",
+    "@types/node": "^26.6.11",
+    "expect": "^30.5.2",
     "filenamify-url": "^4.0.0",
-    "node-html-parser": "^7.0.1",
-    "ts-node": "^10.9.2",
-    "typescript": "^5.9.3"
+    "node-html-parser": "^9.0.7",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
   },
   "dependencies": {}
 }

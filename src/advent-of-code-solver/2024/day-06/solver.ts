@@ -73,7 +73,7 @@ export default class GuardGallivantSolver extends Solver<T> {
     const plain_map = this.input.map((row) => [...row]);
     this.drawGuardRoute(plain_map, new Brush({ vertical: 'X', horizontal: 'X', change: 'X' }));
     this.input.forEach((row, y) => {
-      row.forEach((cell, x) => {
+      row.forEach((_cell, x) => {
         const map = this.input.map((row) => [...row]);
         if (plain_map[y][x] === 'X') {
           map[y][x] = 'O';
