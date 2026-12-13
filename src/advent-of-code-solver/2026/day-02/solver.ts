@@ -28,6 +28,23 @@ export default class FulminatingFarmlandSolver extends Solver<ParsedType> {
   }
 
   solvePartTwo(): number {
-    return 4711;
+    for (let i = 0; i < this.input.length; i++) {
+      const last = this.input[i];
+      const remaining = this.input.slice(i, -1);
+      const next_waypoint = findNextSwap(last, remaining);
+    }
+    const res = this.input.reduce(
+      (prev: { val: number; prev: string }, cur: string) => {
+        const diff = reference.indexOf(cur) - reference.indexOf(prev.prev);
+        return { val: prev.val + (diff > 0 ? diff : diff + 6), prev: cur };
+      },
+      { val: 0, prev: 'r' },
+    );
+    return res.val;
+  }
+}
+function findNext(last, remaining) {
+  for (let i = 0; i < remaining.length; i++) {
+    
   }
 }

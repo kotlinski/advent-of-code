@@ -35,10 +35,10 @@ describe('day 2', () => {
     });
   });
   describe('part two', () => {
-    it(`should equal to 4711`, () => {
-      solver = new FulminatingFarmlandSolver(input);
+    it(`should equal to 32 with rybryb`, () => {
+      solver = new FulminatingFarmlandSolver('rybryb');
       const result = solver.solvePartTwo();
-      expect(result).toEqual(4711);
+      expect(result).toEqual(32);
     });
   });
 });
